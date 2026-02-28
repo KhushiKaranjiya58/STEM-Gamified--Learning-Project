@@ -1,8 +1,8 @@
-🌟 STEM Gamified Learning Platform
+**🌟 STEM Gamified Learning Platform**
 
 An interactive full-stack web application designed to make STEM learning engaging and fun through gamification techniques like quizzes, scoring systems, rewards, and progress tracking.
 
-📌 Project Overview
+**📌 Project Overview**
 
 The STEM Gamified Learning Platform is built to enhance student engagement in Science, Technology, Engineering, and Mathematics by transforming traditional learning into an interactive game-based experience.
 
@@ -18,7 +18,8 @@ Rewarding progress through points and levels
 
 This project demonstrates full-stack development skills including frontend design, backend API creation, and database integration.
 
-🚀 Key Features
+
+**🚀 Key Features**
 
 🔐 User Authentication (Register & Login System)
 
@@ -34,7 +35,7 @@ This project demonstrates full-stack development skills including frontend desig
 
 📱 Responsive UI for better user experience
 
-🛠 Tech Stack
+**🛠 Tech Stack**
 Frontend
 
 React.js
@@ -59,7 +60,7 @@ Version Control
 
 Git & GitHub
 
-⚙️ How It Works
+**⚙️ How It Works**
 
 User registers and logs in.
 
@@ -73,7 +74,7 @@ Score is calculated and stored in the database.
 
 Progress and rewards are displayed on dashboard.
 
-📂 Project Structure
+**📂 Project Structure**
 STEM-Gamified-Learning-Project
 │── client/        # Frontend (React)
 │── server/        # Backend (Node + Express)
@@ -81,7 +82,8 @@ STEM-Gamified-Learning-Project
 │── models/        # Database Schemas
 │── controllers/   # Business Logic
 │── package.json
-🎯 Learning Outcomes
+
+**🎯 Learning Outcomes**
 
 Through this project, I strengthened my understanding of:
 
@@ -97,7 +99,8 @@ Authentication handling
 
 Version control using Git
 
-🔮 Future Improvements
+
+**🔮 Future Improvements**
 
 🏅 Global Leaderboard
 
@@ -109,8 +112,8 @@ Version control using Git
 
 🌍 Deployment on cloud platform
 
-👩‍💻 Author
 
+**👩‍💻 Author**
 Khushi Karanjiya
 B.Tech - Computer Science & Engineering
 Aspiring Full-Stack Developer
